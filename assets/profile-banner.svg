@@ -4,25 +4,21 @@
       <stop offset="0" stop-color="#0b1220"/>
       <stop offset="1" stop-color="#172235"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ff7a18"/>
-      <stop offset="1" stop-color="#ffb15c"/>
-    </linearGradient>
   </defs>
   <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
-  <circle cx="1040" cy="45" r="210" fill="#ff7a18" opacity=".08"/>
-  <circle cx="1110" cy="285" r="145" fill="#ff7a18" opacity=".08"/>
-  <path d="M0 270 C250 230 420 330 680 270 S1000 220 1200 255" fill="none" stroke="#ff8a2a" stroke-width="2" opacity=".45"/>
-  <rect x="64" y="64" width="7" height="188" rx="3.5" fill="url(#accent)"/>
-  <text x="98" y="120" fill="#ff9a42" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="4">PORTFOLIO • GITHUB</text>
+  <circle cx="1040" cy="45" r="210" fill="#8ca3bf" opacity=".08"/>
+  <circle cx="1110" cy="285" r="145" fill="#8ca3bf" opacity=".07"/>
+  <path d="M0 270 C250 230 420 330 680 270 S1000 220 1200 255" fill="none" stroke="#9fb2c9" stroke-width="2" opacity=".35"/>
+  <rect x="64" y="64" width="7" height="188" rx="3.5" fill="#e7edf5"/>
+  <text x="98" y="120" fill="#cbd7e6" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="4">PORTFOLIO • GITHUB</text>
   <text x="96" y="180" fill="#ffffff" font-family="Arial, sans-serif" font-size="43" font-weight="700">THÉRÈSE DIBOR FAYE</text>
   <text x="98" y="220" fill="#d5deea" font-family="Arial, sans-serif" font-size="22">Digital Performance • Data • Web &amp; Mobile Development</text>
-  <text x="98" y="260" fill="#ffad65" font-family="Arial, sans-serif" font-size="17">DAKAR, SENEGAL  |  OPEN TO INTERNSHIP &amp; EMPLOYMENT</text>
-  <g fill="#ff9a42" opacity=".8">
+  <text x="98" y="260" fill="#b8c7d9" font-family="Arial, sans-serif" font-size="17">DAKAR, SENEGAL  |  OPEN TO INTERNSHIP &amp; EMPLOYMENT</text>
+  <g fill="#dce5ef" opacity=".75">
     <circle cx="1020" cy="125" r="5"/><circle cx="1060" cy="155" r="5"/><circle cx="1100" cy="115" r="5"/>
     <circle cx="1140" cy="155" r="5"/><circle cx="1080" cy="205" r="5"/>
   </g>
-  <g stroke="#ff9a42" stroke-width="2" opacity=".35" fill="none">
+  <g stroke="#c5d2e2" stroke-width="2" opacity=".35" fill="none">
     <path d="M1020 125 L1060 155 L1100 115 L1140 155 L1080 205 L1060 155"/>
   </g>
 </svg>
