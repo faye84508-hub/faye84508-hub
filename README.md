@@ -1,109 +1,112 @@
-# Bonjour, je suis THÉRÈSE DIBOR FAYE
+<div align="center">
+
+<img src="assets/profile-banner.svg" alt="Bannière de présentation de Thérèse Dibor Faye" width="100%" />
+
+# THÉRÈSE DIBOR FAYE
 
 ### Technicienne supérieure en Analyse de la Performance Digitale
 
-**Data Analyst · Développement de sites web · Développement mobile · Intelligence Artificielle · DevOps · Marketing Digital**
+**Data Analyst · Création de sites web · Développement mobile · IA · DevOps · Marketing digital**
 
-Je conçois des solutions numériques et exploite les données pour répondre à des besoins concrets. Je réalise également des sites web, des interfaces adaptées aux besoins des utilisateurs et des applications web et mobiles.
+[![Disponibilité](https://img.shields.io/badge/DISPONIBLE-Stage%20%26%20Emploi-ff7a18?style=for-the-badge)](mailto:faye84508@gmail.com)
+[![Localisation](https://img.shields.io/badge/LOCALISATION-Dakar%2C%20Sénégal-242b38?style=for-the-badge)](https://github.com/faye84508-hub)
 
-- 📍 Dakar, Sénégal
-- 🎓 Formation en Analyse de la Performance Digitale — ISEP Amadou Trawaré de Diamniadio
-- 💼 À la recherche d'un **stage ou d'un emploi**
-- 🟢 Disponible immédiatement — Dakar et Diamniadio
+[LinkedIn](https://www.linkedin.com/in/th%C3%A9r%C3%A8se-dibor-faye-b95423389/) · [GitHub](https://github.com/faye84508-hub) · [E-mail](mailto:faye84508@gmail.com)
 
----
-
-## Compétences techniques
-
-### Data & Intelligence artificielle
-- Python, Pandas, NumPy, SQL
-- Préparation, nettoyage et analyse de données
-- Visualisation de données et tableaux de bord
-- Notions de Machine Learning et Deep Learning
-
-### Création de sites web & développement
-- Création et intégration de sites web
-- WordPress, Elementor et WooCommerce
-- HTML, CSS, JavaScript
-- Python, Django, Django REST Framework
-- React et Angular — bases
-- Conception et intégration d'API REST
-
-### Développement mobile
-- Flutter, Dart
-- Création d'interfaces et intégration avec des API
-
-### Bases de données & outils
-- PostgreSQL, MySQL, SQLite
-- Excel, Power BI
-- Git, GitHub, GitLab
-- Docker, Kubernetes (k3s), Linux
-- Canva, Figma, VS Code
-
-### Marketing digital & communication
-- Community management et animation de communautés
-- Création et planification de contenus
-- Réseaux sociaux et modération
-- Marketing digital, SEO et SEA
-- Suivi des indicateurs et analyse des performances
+</div>
 
 ---
 
-## Projets
+## À propos
+
+Je conçois des solutions numériques et exploite les données pour répondre à des besoins concrets. Je réalise des sites web, développe des applications web et mobiles et travaille sur des projets mêlant données, technologie et performance digitale.
+
+- **Formation :** Analyse de la Performance Digitale — ISEP Amadou Trawaré de Diamniadio
+- **Objectif :** stage ou emploi
+- **Disponibilité :** immédiate
+- **Zone :** Dakar et Diamniadio, Sénégal
+
+---
+
+## Compétences
+
+| Domaine | Compétences |
+|---|---|
+| **Data & IA** | Python, Pandas, NumPy, SQL, analyse et visualisation de données, notions de Machine Learning |
+| **Sites web** | WordPress, Elementor, WooCommerce, HTML, CSS, JavaScript |
+| **Développement web** | Python, Django, Django REST Framework, API REST, React et Angular (bases) |
+| **Développement mobile** | Flutter, Dart, intégration d'API |
+| **Bases de données** | PostgreSQL, MySQL, SQLite |
+| **DevOps & outils** | Git, GitHub, GitLab, Docker, Kubernetes (k3s), Linux |
+| **Marketing digital** | Community management, création de contenu, SEO, SEA, suivi des performances |
+| **Design & productivité** | Canva, Figma, Excel, Power BI, VS Code |
+
+## Technologies
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-ff7a18?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-ff7a18?style=for-the-badge&logo=django&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-ff7a18?style=for-the-badge&logo=flutter&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-ff7a18?style=for-the-badge&logo=wordpress&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-ff7a18?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-ff7a18?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ff7a18?style=for-the-badge&logo=javascript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-ff7a18?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-ff7a18?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-ff7a18?style=for-the-badge&logo=git&logoColor=white)
+
+</div>
+
+---
+
+## Projets mis en avant
 
 ### MBEYMI — Gestion des récoltes et traçabilité
-Application dédiée au suivi des récoltes et à la réduction des pertes post-récolte.
+
+Solution AgriTech consacrée au suivi des récoltes et à la réduction des pertes post-récolte.
+
 - Enregistrement et suivi des lots de récolte
 - Gestion des stocks et des mouvements
 - Traçabilité des produits
 - Tableaux de bord et rapports de suivi
 
-**Technologies :** Flutter, Django REST Framework, PostgreSQL
+**Stack :** Flutter · Django REST Framework · PostgreSQL
 
 ### Agent IA de statistiques
-Projet d'exploration autour de l'analyse de données et de l'accès aux indicateurs à travers une interface applicative.
 
-**Technologies :** Python, Django, SQL
+Projet d'exploration autour du traitement et de l'analyse des données, avec une interface applicative pour consulter les indicateurs.
 
-### Sites web et applications numériques
-Réalisation de sites web et de projets pratiques portant sur la création d'interfaces, la gestion de contenus, les fonctionnalités web et l'intégration de services.
+**Stack :** Python · Django · SQL
 
-**Technologies :** WordPress, Elementor, WooCommerce, HTML, CSS, JavaScript, Django
+### Création de sites web
 
----
+Réalisation de sites web et de projets numériques : intégration d'interfaces, gestion de contenus et mise en place de fonctionnalités web.
 
-## Outils & environnements
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
-</p>
+**Stack :** WordPress · Elementor · WooCommerce · HTML · CSS · JavaScript · Django
 
 ---
 
 ## Langues
-- Français : courant
-- Wolof et Sérère : langues maternelles
-- Anglais : niveau intermédiaire
+
+- **Français :** courant
+- **Wolof et Sérère :** langues maternelles
+- **Anglais :** niveau intermédiaire
+
+## Contact
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ff7a18?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/th%C3%A9r%C3%A8se-dibor-faye-b95423389/)
+[![E-mail](https://img.shields.io/badge/E--mail-ff7a18?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faye84508@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-ff7a18?style=for-the-badge&logo=github&logoColor=white)](https://github.com/faye84508-hub)
+
+**Téléphone :** +221 78 573 34 13
+
+</div>
 
 ---
 
-## Me contacter
-
-- **LinkedIn :** [Mon profil LinkedIn](https://www.linkedin.com/in/th%C3%A9r%C3%A8se-dibor-faye-b95423389/)
-- **GitHub :** [faye84508-hub](https://github.com/faye84508-hub)
-- **E-mail :** [faye84508@gmail.com](mailto:faye84508@gmail.com)
-- **Téléphone :** +221 78 573 34 13
-
----
-
-*Merci de consulter mes dépôts pour découvrir mes réalisations et mon évolution technique.*
+<div align="center">
+<sub>Merci de visiter mon profil. Consultez mes dépôts pour découvrir mes réalisations et mon évolution technique.</sub>
+</div>
