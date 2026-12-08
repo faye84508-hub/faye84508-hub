@@ -19,7 +19,7 @@
 
 ## À propos
 
-Technicienne supérieure en Analyse de la Performance Digitale, je conçois et développe des solutions numériques alliant analyse de données, développement web et mobile. Je mobilise mes compétences en Python, Django, Flutter et SQL pour créer des applications, exploiter les données et contribuer à la résolution de problématiques concrètes. Rigoureuse et motivée, je souhaite mettre mes compétences au service de projets innovants, tout en poursuivant mon évolution professionnelle.
+Technicienne supérieure en Analyse de la Performance Digitale, je conçois et développe des solutions numériques alliant analyse de données, développement web et mobile, ainsi qu’intelligence artificielle. Je maîtrise l’utilisation d’outils d’IA générative et leur intégration dans des workflows et des applications, notamment pour assister le développement, automatiser certaines tâches et exploiter l’information. Je mobilise également mes compétences en Python, Django, Flutter et SQL pour créer des applications et contribuer à la résolution de problématiques concrètes. Rigoureuse et motivée, je souhaite mettre mes compétences au service de projets innovants, tout en poursuivant mon évolution professionnelle.
 
 - **Formation :** Analyse de la Performance Digitale — ISEP Amadou Trawaré de Diamniadio
 - **Objectif :** stage ou emploi
