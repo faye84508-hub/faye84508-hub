@@ -60,9 +60,9 @@ Je conçois des solutions numériques et exploite les données pour répondre à
 
 ---
 
-## Projets publics mis en avant
+## Projets sélectionnés
 
-Les dépôts ci-dessous sont accessibles aux recruteurs sans connexion particulière.
+Les projets sont classés selon leur intérêt pour présenter mes compétences en développement, données et conception de solutions numériques. Les dépôts indiqués comme privés ne sont pas encore consultables publiquement ; leur ouverture dépend d'une vérification technique et de sécurité.
 
 ### 1. [Job Étudiant SN](https://github.com/faye84508-hub/job_etudiant_sn)
 Application de recherche d'opportunités étudiantes réunissant une application Flutter et une API Django.
@@ -72,20 +72,29 @@ Application de recherche d'opportunités étudiantes réunissant une application
 API de gestion de bibliothèque : auteurs, livres, catégories, favoris, emprunts et authentification JWT.
 **Technologies :** Python · Django REST Framework · JWT · SQL
 
-### 3. [Sombel Hiver](https://github.com/faye84508-hub/sombel-hiver)
+### 3. [CIAT IncuPilot](https://github.com/faye84508-hub/ciat-incupilot)
+Prototype de plateforme de suivi d'incubateur : gestion des porteurs de projets, mentors, activités et rapports. Le projet comprend une interface React et un backend Django. Certaines fonctionnalités restent à finaliser et les permissions doivent être renforcées avant une mise en production.
+**Technologies :** React · Vite · Django · API REST
+**Statut :** prototype en cours de développement — dépôt privé, accès sur demande.
+
+### 4. [RZ Business — boutique en ligne](https://github.com/faye84508-hub/pixel-precision-api)
+Projet de vitrine e-commerce avec catalogue de produits, informations de livraison et parcours de commande.
+**Technologies :** React · TypeScript
+**Statut :** dépôt privé — publication après vérification.
+
+### 5. [SGHotel Dashboard](https://github.com/faye84508-hub/SGHotel-Dashboard-S1)
+Prototype de tableau de bord développé avec Django pour présenter des indicateurs et des vues de suivi. Les chiffres affichés sont des données de démonstration, non reliées à une base de données réelle de l'hôtel.
+**Technologies :** Python · Django · Dashboard
+**Statut :** démonstration — dépôt privé.
+
+### 6. [Sombel Hiver](https://github.com/faye84508-hub/sombel-hiver)
 Site vitrine et catalogue de vêtements avec galerie, témoignages et FAQ. Le formulaire de commande est une maquette d'interface.
 **Technologies :** HTML5 · CSS3
 
-### 4. [Mini Site Web](https://github.com/faye84508-hub/mini-site-web)
-Projet d'intégration web statique réalisé avec HTML et CSS.
-**Technologies :** HTML5 · CSS3
+### Autres réalisations
 
-### 5. [Projet Cuisine](https://github.com/faye84508-hub/projet-cuisine)
-Site statique de présentation de recettes.
-**Technologies :** HTML · Markdown
-
-### Projets complémentaires en préparation
-D'autres projets utilisant React, TypeScript, Django REST et des tableaux de bord sont en cours de vérification et de sécurisation avant leur ouverture au public.
+- [Mini Site Web](https://github.com/faye84508-hub/mini-site-web) — intégration web statique en HTML et CSS.
+- [Projet Cuisine](https://github.com/faye84508-hub/projet-cuisine) — site statique de présentation de recettes.
 
 ## Langues
 
