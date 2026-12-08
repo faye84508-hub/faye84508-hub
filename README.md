@@ -2,9 +2,9 @@
 
 ### Technicienne supérieure en Analyse de la Performance Digitale
 
-**Data Analyst · Développement Web & Mobile · Intelligence Artificielle · DevOps · Marketing Digital**
+**Data Analyst · Développement de sites web · Développement mobile · Intelligence Artificielle · DevOps · Marketing Digital**
 
-Je conçois des solutions numériques et exploite les données pour répondre à des besoins concrets. Mon parcours associe analyse de données, développement d'applications, gestion de bases de données et communication digitale.
+Je conçois des solutions numériques et exploite les données pour répondre à des besoins concrets. Je réalise également des sites web, des interfaces adaptées aux besoins des utilisateurs et des applications web et mobiles.
 
 - 📍 Dakar, Sénégal
 - 🎓 Formation en Analyse de la Performance Digitale — ISEP Amadou Trawaré de Diamniadio
@@ -21,19 +21,24 @@ Je conçois des solutions numériques et exploite les données pour répondre à
 - Visualisation de données et tableaux de bord
 - Notions de Machine Learning et Deep Learning
 
-### Développement web & mobile
-- Python, Django, Django REST Framework
-- Flutter, Dart
+### Création de sites web & développement
+- Création et intégration de sites web
+- WordPress, Elementor et WooCommerce
 - HTML, CSS, JavaScript
+- Python, Django, Django REST Framework
 - React et Angular — bases
 - Conception et intégration d'API REST
+
+### Développement mobile
+- Flutter, Dart
+- Création d'interfaces et intégration avec des API
 
 ### Bases de données & outils
 - PostgreSQL, MySQL, SQLite
 - Excel, Power BI
 - Git, GitHub, GitLab
 - Docker, Kubernetes (k3s), Linux
-- Canva, Figma, WordPress
+- Canva, Figma, VS Code
 
 ### Marketing digital & communication
 - Community management et animation de communautés
@@ -60,10 +65,10 @@ Projet d'exploration autour de l'analyse de données et de l'accès aux indicate
 
 **Technologies :** Python, Django, SQL
 
-### Applications web, mobile et API
-Réalisation de projets pratiques portant sur la création d'interfaces, la gestion de données et l'intégration de services.
+### Sites web et applications numériques
+Réalisation de sites web et de projets pratiques portant sur la création d'interfaces, la gestion de contenus, les fonctionnalités web et l'intégration de services.
 
-**Technologies :** Django, Flutter, HTML, CSS, JavaScript, bases de données
+**Technologies :** WordPress, Elementor, WooCommerce, HTML, CSS, JavaScript, Django
 
 ---
 
@@ -73,10 +78,13 @@ Réalisation de projets pratiques portant sur la création d'interfaces, la gest
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
 </p>
 
