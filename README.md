@@ -60,9 +60,9 @@ Je conçois des solutions numériques et exploite les données pour répondre à
 
 ---
 
-## Projets mis en avant
+## Projets publics mis en avant
 
-Les dépôts ci-dessous sont présentés dans l'ordre de pertinence pour un recrutement en développement web, mobile, backend et analyse de données.
+Les dépôts ci-dessous sont accessibles aux recruteurs sans connexion particulière.
 
 ### 1. [Job Étudiant SN](https://github.com/faye84508-hub/job_etudiant_sn)
 Application de recherche d'opportunités étudiantes réunissant une application Flutter et une API Django.
@@ -72,26 +72,20 @@ Application de recherche d'opportunités étudiantes réunissant une application
 API de gestion de bibliothèque : auteurs, livres, catégories, favoris, emprunts et authentification JWT.
 **Technologies :** Python · Django REST Framework · JWT · SQL
 
-### 3. [RZ Business — site e-commerce](https://github.com/faye84508-hub/pixel-precision-api)
-Interface e-commerce avec catalogue de produits, tarifs, zones de livraison et prise de commande via WhatsApp.
-**Technologies :** React · TypeScript · Vite
-
-### 4. [CIAT IncuPilot](https://github.com/faye84508-hub/ciat-incupilot)
-Prototype de plateforme de suivi d'incubateur, avec interface React et backend Django REST. Plusieurs modules sont encore en cours de finalisation.
-**Technologies :** React · Vite · Django REST Framework
-
-### 5. [SGHotel Dashboard](https://github.com/faye84508-hub/SGHotel-Dashboard-S1)
-Prototype Django de tableau de bord hôtelier utilisant des données de démonstration.
-**Technologies :** Python · Django · HTML · CSS
-
-### 6. [Sombel Hiver](https://github.com/faye84508-hub/sombel-hiver)
+### 3. [Sombel Hiver](https://github.com/faye84508-hub/sombel-hiver)
 Site vitrine et catalogue de vêtements avec galerie, témoignages et FAQ. Le formulaire de commande est une maquette d'interface.
 **Technologies :** HTML5 · CSS3
 
-### Autres réalisations
-- [Blog Django](https://github.com/faye84508-hub/blog_projet1) — projet pédagogique de publication d'articles.
-- [Mini Site Web](https://github.com/faye84508-hub/mini-site-web) — intégration web HTML/CSS.
-- [Projet Cuisine](https://github.com/faye84508-hub/projet-cuisine) — site statique de présentation de recettes.
+### 4. [Mini Site Web](https://github.com/faye84508-hub/mini-site-web)
+Projet d'intégration web statique réalisé avec HTML et CSS.
+**Technologies :** HTML5 · CSS3
+
+### 5. [Projet Cuisine](https://github.com/faye84508-hub/projet-cuisine)
+Site statique de présentation de recettes.
+**Technologies :** HTML · Markdown
+
+### Projets complémentaires en préparation
+D'autres projets utilisant React, TypeScript, Django REST et des tableaux de bord sont en cours de vérification et de sécurisation avant leur ouverture au public.
 
 ## Langues
 
