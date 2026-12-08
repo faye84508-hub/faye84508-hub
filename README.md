@@ -8,8 +8,8 @@
 
 **Data Analyst · Création de sites web · Développement mobile · IA · DevOps · Marketing digital**
 
-[![Disponibilité](https://img.shields.io/badge/DISPONIBLE-Stage%20%26%20Emploi-ff7a18?style=for-the-badge)](mailto:faye84508@gmail.com)
-[![Localisation](https://img.shields.io/badge/LOCALISATION-Dakar%2C%20Sénégal-242b38?style=for-the-badge)](https://github.com/faye84508-hub)
+[![Disponibilité](https://img.shields.io/badge/DISPONIBLE-Stage%20%26%20Emploi-2ea44f?style=for-the-badge)](mailto:faye84508@gmail.com)
+[![Localisation](https://img.shields.io/badge/LOCALISATION-Dakar%2C%20Sénégal-334155?style=for-the-badge)](https://github.com/faye84508-hub)
 
 [LinkedIn](https://www.linkedin.com/in/th%C3%A9r%C3%A8se-dibor-faye-b95423389/) · [GitHub](https://github.com/faye84508-hub) · [E-mail](mailto:faye84508@gmail.com)
 
@@ -45,16 +45,16 @@ Je conçois des solutions numériques et exploite les données pour répondre à
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-ff7a18?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-ff7a18?style=for-the-badge&logo=django&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-ff7a18?style=for-the-badge&logo=flutter&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-ff7a18?style=for-the-badge&logo=wordpress&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-ff7a18?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-ff7a18?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-ff7a18?style=for-the-badge&logo=javascript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-ff7a18?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-ff7a18?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-ff7a18?style=for-the-badge&logo=git&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
@@ -97,9 +97,9 @@ Réalisation de sites web et de projets numériques : intégration d'interfaces,
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ff7a18?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/th%C3%A9r%C3%A8se-dibor-faye-b95423389/)
-[![E-mail](https://img.shields.io/badge/E--mail-ff7a18?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faye84508@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-ff7a18?style=for-the-badge&logo=github&logoColor=white)](https://github.com/faye84508-hub)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/th%C3%A9r%C3%A8se-dibor-faye-b95423389/)
+[![E-mail](https://img.shields.io/badge/E--mail-64748B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faye84508@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/faye84508-hub)
 
 **Téléphone :** +221 78 573 34 13
 
